@@ -1,0 +1,719 @@
+/* =======================
+   GLOBAL
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0F172A;
+    color: #F8FAFC;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Orbitron', jolly rodger;
+    letter-spacing: 1px;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+/* =======================
+   HEADER
+======================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #0F172A;
+    border-bottom: 1px solid #475569;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.gambar {
+    height: 84;
+    width: 20;
+}
+
+.logo {
+    justify-content: left;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #CBD5E1;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav .active {
+    color: #7C3AED;
+}
+
+/* =======================
+   POPULAR & TROOP CARDS
+======================= */
+.popular {
+    border-top: 1px solid #CBD5E1;
+    border-bottom: 1px solid #CBD5E1;
+    text-align: center;
+}
+
+.popular h2 {
+    text-align: center;
+}
+
+.section-desc {
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto 40px;
+    color: #CBD5E1;
+}
+
+.troop-card {
+    background: #1E293B;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+    width: 250px;
+    height: auto;
+    display: grid;
+}
+
+.troop-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.5);
+}
+
+.troop-card img,
+.item img {
+    width: 160px;
+    height: 200px;
+    object-fit: contain;
+    background: #334155;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.troop-card img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* =======================
+   UPDATE (SLIDER)
+======================= */
+.slider {
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    transition: transform 1s ease-in-out;
+}
+
+.slides img {
+    width: 100%;
+    flex-shrink: 0;
+    height: 60vh;
+    object-fit: cover;
+}
+
+.controls button {
+    height: auto;
+    width: 150px;
+    background-color: #7C3AED;
+    font-size: large;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+.btn-primary {
+    background-color: #7C3AED;
+    padding: 12px 25px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #6D28D9;
+}
+
+.btn-secondary {
+    border: 2px solid #7C3AED;
+    padding: 12px 25px;
+    border-radius: 15px;
+    color: #7C3AED;
+    text-decoration: none;
+}
+
+.btn-secondary:hover {
+    background-color: #7C3AED;
+    color: white;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+/* =======================
+   HERO
+======================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background: linear-gradient(to right, #0F172A, #1E1B4B);
+}
+
+.hero-text {
+    max-width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #CBD5E1;
+    margin-bottom: 30px;
+}
+
+/* =======================
+   CARDS
+======================= */
+.card {
+    background-color: #334155;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* =======================
+   TROOPS HOVER
+======================= */
+.troop-stats {
+    position: relative;
+    bottom: 1;
+    width: 100%;
+    background-color: #F43F5E;
+    padding: 15px;
+    transform: translateY(100%);
+    transition: 0.3s;
+}
+
+.troop-card:hover .troop-stats {
+    transform: translateY(0);
+}
+
+/* =======================
+   FORM
+======================= */
+form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+select,
+textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #475569;
+    background-color: #334155;
+    color: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border: 2px solid #10B981;
+    outline: none;
+}
+
+button {
+    background-color: #6D28D9;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    max-width: 200px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* =======================
+   ABOUT
+======================= */
+.about-text {
+    max-width: 600px;
+}
+
+.about-desc {
+    font-size: 16px;
+    color: #CBD5E1;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.milestones {
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+.milestones li {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+    background-color: #0B1120;
+    text-align: center;
+    padding: 30px;
+    margin-top: 0px;
+}
+
+.footer {
+    background: #020617;
+    padding: 40px 8%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-logo {
+    width: 60px;
+}
+
+.footer-left p {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+/* menu */
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-menu a {
+    color: #CBD5E1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-menu a:hover {
+    color: #7C3AED;
+}
+
+/* Sosial media*/
+.footer-social h4 {
+    margin-bottom: 10px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.icons {
+    display: flex;
+    gap: 15px;
+    font-size: 18px;
+}
+
+.icons span {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icons span:hover {
+    transform: scale(1.2);
+    color: #7C3AED;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* ================
+   RESPONSIVE 
+====================*/
+@media screen and (max-width: 768px) {
+    
+    header {
+        flex-wrap: wrap; 
+    }
+
+    .menu-toggle {
+        display: block;
+        margin-left: auto; 
+    }
+
+    nav {
+        width: 100%; 
+    }
+
+    nav ul {
+        max-width: 100px;
+        display: none;
+        flex-direction: column;
+        border: 1px solid white;
+        text-align: center; 
+        gap: 15px;
+        margin-top: 15px;
+        padding-bottom: 10px;
+        margin-left: auto;
+        
+    }
+
+    nav ul.show {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+}
+
+/* =======================
+   GALLERY
+======================= */
+.gallery-grid,
+.troop-grid {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.gallery {
+    text-align: center;
+}
+
+.gallery h1 {
+    margin-bottom: 40px;
+}
+
+/* card */
+.item {
+    text-align: center;
+}
+
+/* nama */
+.name {
+    background: #E5E7EB;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 5px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* type */
+.type {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #CBD5E1;
+}
+
+/* =======================
+   MODAL
+======================= */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #475569;
+    padding: 20px;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 10px;
+}
+
+.close {
+    float: right;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-body {
+    display: flex;
+    gap: 20px;
+}
+
+.modal-body img {
+    width: 300px;
+}
+
+.modal-info {
+    flex: 1;
+}
+
+/* =======================
+   MISSION
+======================= */
+.mission {
+    border-bottom: 1px solid white;
+}
+
+.mission-content {
+    padding: 15px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.mission h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.mission p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: #cbd5e1;
+}
+
+/* =======================
+   HISTORY
+======================= */
+.history {
+    background-color: #334155;
+}
+
+.history-content {
+    padding: 10px 10px;
+    max-width: 1400px;
+    margin: auto;
+    color: white;
+}
+
+.history h2 {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.history p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    color: #cbd5e1;
+}
+
+/* =======================
+   TIMELINE
+======================= */
+.timeline {
+    text-align: center;
+    padding: 60px 20px;
+    background: #0F172A;
+    color: white;
+    border-top: solid 1px white;
+    border-bottom: solid 1px white;
+}
+
+.timeline h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    margin-bottom: 50px;
+    color: #cbd5e1;
+}
+
+.timeline-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.timeline-left,
+.timeline-right {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    font-size: 15px;
+}
+
+.timeline-center {
+    position: relative;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.line {
+    position: absolute;
+    width: 6px;
+    height: 100%;
+    background: linear-gradient(#9333EA, #7C3AED);
+    border-radius: 10px;
+}
+
+.dot {
+    width: 25px;
+    height: 25px;
+    background: #9333EA;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* =======================
+   FOUNDERS
+======================= */
+.founders {
+    background-color: #334155;
+}
+
+.founders-content {
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.founders h2 {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.founders p {
+    margin-bottom: 10px;
+    line-height: 1.7;
+    color: #cbd5e1;
+}
+
+/* =======================
+   REGISTER
+======================= */
+.register {
+    min-height: 100vh;
+    display: grid;
+    justify-content: center;
+}
+
+.text-title-register h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.text-title-register h2 {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.text-title-register h3 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+#registerForm {
+    justify-content: center;
+    background-color: #1E293B;
+    max-width: 1000px;
+}
+
+form label {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+form input {
+    margin-left: 20px;
+    margin-right: 20px;
+    max-width: 1000px;
+    border-radius: 15px;
+}
+
+form select {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+form textarea {
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 130px;
+}

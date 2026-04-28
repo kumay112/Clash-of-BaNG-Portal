@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery - Clash of BaNG</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="head">
+            <div class="gambar"> <img src="gambar/logo_game-removebg-preview.png"></div>
+            <div class="logo">Clash of BaNG</div>
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            &#9776; 
+        </div>
+
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="troops.html">Troops</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="gallery">
+    <h1>Discover Our Gallery</h1>
+
+    <div class="gallery-grid">
+
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Shadow Reaper</span> <br>','gambar/Shadow_Reaper.jpg','Assassin','This figure is the embodiment of death moving in the shadows. As an executioner who relies on speed, they use a scythe or short dagger to harvest opponents souls before they even realize their presence. Their fighting style is highly focused on surprise attacks and erasing tracks, making them a terrifying nightmare for isolated enemies')">
+            <img src="gambar/Shadow_Reaper.jpg">
+            <div class="name">Shadow Reaper</div>
+            <p class="type">Assassin</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Inferno Knight</span> <br>','gambar/Inferno_knight.avif','Tank','This armored knight brings the power of hellfire to the front lines. They not only fight with immense physical strength but also burn the surrounding area to apply mental and physical pressure on enemies. They are a walking fortress capable of absorbing massive damage while retaliating with blasts of thermal energy that shatter armor.')">
+            <img src="gambar/Inferno_knight.avif">
+            <div class="name">Inferno Knight</div>
+            <p class="type">Tank</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Venom Witch</span> <br>','gambar/Venom_Witch.jpg','Mage','A master of forbidden magic who uses poison as her primary weapon. She doesnt attack directly, but rather paralyzes enemies slowly through curses and toxic gases that damage the nerves. Her main focus is battlefield control, making opponents weak, slow, and frustrated until they finally collapse from the accumulation of poison in their bodies.')">
+            <img src="gambar/Venom_Witch.jpg">
+            <div class="name">Venom Witch</div>
+            <p class="type">Mage</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Flame Archer</span> <br>','gambar/Flame_Archer.jpg','Marksman','This archer possesses deadly accuracy with arrows that are always ablaze. They keep a safe distance from enemy crowds while raining down long-range shots that can trigger explosions upon impact. Their high mobility allows them to constantly move to avoid close-range attacks while still dealing stable damage from afar.')">
+            <img src="gambar/Flame_Archer.jpg">
+            <div class="name">Flame Archer</div>
+            <p class="type">Marksman</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Shadow Dagger</span> <br>','gambar/shadow_dagger.jpg','Bow','Shadow Dagger is a short bow made of black bone capable of silencing the sound of its bending string. Although the name remains Dagger, this weapon is actually a mechanical bow that launches thin arrows with lightning speed, designed specifically for the Shadow Reaper to execute targets from the dark without a sound. Each fired arrow carries dark energy that deals incredible critical damage if it hits a vital point, making it a ranged weapon with the soul of a close-quarters assassin.')">
+            <img src="gambar/shadow_dagger.jpg">
+            <div class="name">Shadow Dagger</div>
+            <p class="type">Bow</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Iron Gaunlets</span> <br>','gambar/iron_gauntlets.jpg','Wand','Iron Gauntlets are a short magic wand shaped like a steel fist at its tip, functioning as a power catalyst for the Inferno Knight. Instead of being used to strike physically, this wand manipulates fire energy to create explosions around the user or summon blazing fire armor. This weapon transforms magical power into an impenetrable physical defense, allowing the fire knight to stand firm in the middle of the battlefield while casting armor-shattering spells.')">
+            <img src="gambar/iron_gauntlets.jpg">
+            <div class="name">Iron Gaunlets</div>
+            <p class="type">Wand</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Stamina Elixir</span> <br>','gambar/stamina_elixir.jpg','Potion','Stamina Elixir is a neon-blue liquid potion that becomes a vital key to survival on the battlefield, especially for the Flame Archer who must keep moving. This potion works by instantly boosting oxygen flow in the blood, eliminating pain and muscle fatigue within seconds after consumption. By consuming this potion, an archer can draw their bow repeatedly with full power and perform agile maneuvers to evade enemy pursuit without feeling tired in the slightest.')">
+            <img src="gambar/stamina_elixir.jpg" >
+            <div class="name">Stamina Elixir</div>
+            <p class="type">Potion</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Void Blade</span> <br>','gambar/Void_blade.jpg','Sword','Void Blade is a cursed sword featuring a dark purple blade that appears to throb as if breathing. This sword is the primary weapon for the Venom Witch, where every slash not only inflicts physical wounds but also injects magical poison into the opponents bloodstream. The blade has a unique ability to absorb life energy from wounded enemies and transfer it back to the user, creating a terrifying balance between graceful sword strikes and deadly poison magic.')">
+            <img src="gambar/Void_blade.jpg">
+            <div class="name">Void Blade</div>
+            <p class="type">Sword</p>
+        </div>
+         <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Ice guardian</span> <br>','gambar/Ice_guardian.webp','Crowd Control','A giant figure made of eternal ice, acting as the master of absolute defense. They do not move much but can freeze the surrounding ground to halt enemy movements instantly. Their fighting style is highly defensive; they create giant ice walls and localized blizzards that drastically reduce opponents attack speed (Slow), making them the most stable protector for the rest of the team.')">
+            <img src="gambar/Ice_guardian.webp">
+            <div class="name">Ice Guardian</div>
+            <p class="type">Crowd Control</p>
+        </div>
+        <div class="item"
+            onclick="openModal('<span style=\'color: grey; font-weight: strong;\'>Strom Rider</span> <br>','gambar/Strom_rider.jpg','Speedster','An agile fighter who moves as fast as lightning on the battlefield. They are a master of chain attacks who utilize electrical energy to jump from one enemy to another in an instant. The Storm Rider does not deliver one massive blow, but rather hundreds of small attacks that provide a shock effect (Stun). They are highly skilled at breaking enemy concentration and disappearing before they can retaliate.')">
+            <img src="gambar/Strom_rider.jpg">
+            <div class="name">Strom Rider</div>
+            <p class="type">Speedster</p>
+        </div>
+        <div class="item"
+            onclick="openModal('???','gambar/NEXT2.png','???','???')">
+            <img src="gambar/NEXT1.png">
+            <div class="name">???</div>
+            <p class="type">???</p>
+        </div>
+          <div class="item"
+            onclick="openModal('???','gambar/NEXT2.png','???','???')">
+            <img src="gambar/NEXT2.png">
+            <div class="name">???</div>
+            <p class="type">???</p>
+        </div>
+
+    </div>
+</section>
+<div id="modal" class="modal">
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <div class="modal-body">
+            <img id="modal-img">
+
+            <div class="modal-info">
+                <h2 id="modal-name"></h2>
+                <p id="modal-type"></p>
+                <p id="modal-desc"></p>
+            </div>
+        </div>
+
+    </div>
+</div>
+   <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <img src="gambar/logo_game-removebg-preview.png" class="footer-logo">
+            <p>&copy; 2026 Clash of BaNG. All Rights Reserved.</p>
+        </div>
+        <div class="footer-menu">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="troops.html">Troops</a>
+            <a href="about.html">About</a>
+            <a href="register.html">Register</a>
+        </div>
+        <div class="footer-social">
+            <h4>FOLLOW US</h4>
+            <div class="icons">
+                <span>ⓕ</span>
+                <span>🅾</span>
+                <span>【ꚠ】</span>
+                <span>[in]</span>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
